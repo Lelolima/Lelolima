@@ -16,7 +16,7 @@
 
 I design and build applied AI systems in Python: services that put language models, computer vision and automation behind clear APIs, with configuration, logging and tests treated as part of the product rather than an afterthought. My background is in data science and business intelligence, and my current focus is the engineering around models — orchestration, provider fallback, integration with existing systems, and the safeguards that make automation safe to run.
 
-The repositories here are public, personal projects. Each one states its maturity plainly, and the evidence (code, tests, CI definitions) is linked so it can be checked.
+The projects featured here are public, personal work. Read the maturity note first, then use the linked code, tests or CI definition to check what is actually implemented. A prototype or a passing workflow is not, by itself, evidence of production readiness.
 
 <details>
 <summary>🇧🇷 <strong>Ler em português</strong></summary>
@@ -28,7 +28,7 @@ Engenharia de IA aplicada em Python — sistemas com LLMs, visão computacional 
 
 ## Core Engineering Expertise
 
-Click a domain to expand it. Tools listed are the ones used in the public code on this account.
+Expand a domain to review the stack used across the public projects.
 
 <details open>
 <summary><strong>AI &amp; LLM Systems</strong></summary>
@@ -72,7 +72,11 @@ Click a domain to expand it. Tools listed are the ones used in the public code o
 
 ## Selected Engineering Projects
 
-Each project opens to show the approach, stack, maturity and where to verify it.
+Open a project card to see its scope, maturity and verification links.
+
+![Illustrated review flow: read the scope, inspect the implementation, then check the evidence.](assets/project-review.svg)
+
+The image is illustrative. The project cards below are interactive on GitHub.
 
 <details open>
 <summary><strong>Automation-Computer</strong> — LLM-planned desktop and web automation</summary>
@@ -125,7 +129,7 @@ Each project opens to show the approach, stack, maturity and where to verify it.
 | **Problem** | Extracting, analysing and comparing the content of uploaded documents. |
 | **Approach** | REST API for upload, text extraction, text analysis and version comparison, with a web client. |
 | **Stack** | Python · FastAPI · PyMuPDF · python-docx · Tesseract OCR · React · TypeScript · Docker Compose |
-| **Maturity** | Prototype. Backend services and front-end pages implemented. |
+| **Maturity** | Prototype. Includes OCR, a rules-based analyzer (not an LLM), and a web interface. |
 | **Evidence** | [Code](https://github.com/Lelolima/Sistema-de-Gerenciamento-de-Documentos-com-IA) · [Backend tests](https://github.com/Lelolima/Sistema-de-Gerenciamento-de-Documentos-com-IA/tree/main/project/backend/tests) |
 
 </details>
@@ -166,7 +170,7 @@ Each project opens to show the approach, stack, maturity and where to verify it.
 <br>
 
 - [ShadowForge-Agent](https://github.com/Lelolima/ShadowForge-Agent) — research into agent decision loops and guardrails for authorised security testing.
-- [O-olho-de-DEUS](https://github.com/Lelolima/O-olho-de-DEUS) — study of an edge-to-cloud video analytics architecture with privacy masking, human review and audit logging.
+- [O-olho-de-DEUS](https://github.com/Lelolima/O-olho-de-DEUS) — edge video analytics prototype with privacy masking, human review and audit logging.
 - [Advanced-AI-Pipeline-Architecture](https://github.com/Lelolima/Advanced-AI-Pipeline-Architecture) — exploration of a multimodal analysis pipeline with a TypeScript interface and a Python backend.
 
 </details>

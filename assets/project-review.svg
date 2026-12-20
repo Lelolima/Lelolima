@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 285" role="img" aria-labelledby="title desc">
+<title id="title">How to review a featured project</title><desc id="desc">Three steps: read the scope, inspect the code, and check tests and limitations. This graphic is illustrative.</desc>
+<style>.frame{animation:route 4s steps(1,end) 1}@keyframes route{0%{transform:translateX(0)} 33%{transform:translateX(275px)} 66%,100%{transform:translateX(550px)}}@media(prefers-reduced-motion:reduce){.frame{animation:none}}</style>
+<rect width="920" height="285" rx="20" fill="#0f172a"/><text x="42" y="47" fill="#a7f3d0" font-size="15" font-family="sans-serif">ENGINEERING PORTFOLIO · REVIEW GUIDE</text><text x="42" y="86" fill="#f1f5f9" font-size="27" font-weight="700" font-family="sans-serif">Follow the evidence</text>
+<g fill="#1e293b"><rect x="42" y="112" width="266" height="104" rx="12"/><rect x="317" y="112" width="266" height="104" rx="12"/><rect x="592" y="112" width="266" height="104" rx="12"/></g>
+<rect class="frame" x="42" y="112" width="266" height="104" rx="12" fill="none" stroke="#6ee7b7" stroke-width="3"/>
+<g fill="#f1f5f9" font-size="20" font-weight="700" font-family="sans-serif"><text x="58" y="155">01 · Read the scope</text><text x="333" y="155">02 · Inspect the code</text><text x="608" y="155">03 · Check the tests</text></g>
+<g fill="#cbd5e1" font-size="16" font-family="sans-serif"><text x="58" y="184">Prototype or study?</text><text x="333" y="184">What actually runs?</text><text x="608" y="184">What is still unverified?</text><text x="42" y="252">Illustration only. Open a project card to explore the linked evidence.</text></g>
+</svg>
